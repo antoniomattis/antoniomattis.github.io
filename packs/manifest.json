@@ -2,16 +2,16 @@
   "format": 1,
   "packs": {
     "es": {
-      "version": 3,
-      "file": "es-3.json.gz",
-      "bytes": 2439333,
-      "sha256": "7afe8f384023bca283c125bdc566ea3088a2d9f723a72bcb7abf65e84ab65be6"
+      "version": 4,
+      "file": "es-4.json.gz",
+      "bytes": 2442342,
+      "sha256": "6e8a482e77844ac9ec150598a74087023e2bd31b1ac7ad4fc9b8981d405091e4"
     },
     "fr": {
-      "version": 3,
-      "file": "fr-3.json.gz",
-      "bytes": 1714491,
-      "sha256": "6c895c992607dbd44fe131aed8cc4314809ac59360320fa28314d8a24f7ddda8"
+      "version": 4,
+      "file": "fr-4.json.gz",
+      "bytes": 1718053,
+      "sha256": "d81a46fddf6618bd2199bd895f13abfb799c55e44c85150d355d43fea07c922f"
     }
   }
 }
